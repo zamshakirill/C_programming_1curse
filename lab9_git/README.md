@@ -1,7 +1,7 @@
 # Практическое задание 9. Git
 
 **Выполнил:** Kirill Zamsha  
-**Репозиторий:** [zamshakiri11/C_programming_1curse](https://github.com/zamshakiri11/C_programming_1curse)  
+**Репозиторий:** [zamshakirill/C_programming_1curse](https://github.com/zamshakirill/C_programming_1curse)  
 **Папка с работой:** `lab9_git`  
 **Среда выполнения:** Windows, PowerShell, Git, GitHub, Notepad / VS Code
 
@@ -22,7 +22,7 @@
 Репозиторий был склонирован на компьютер, после чего настроены имя и почта автора коммитов:
 
 ```bash
-git clone https://github.com/zamshakiri11/C_programming_1curse.git
+git clone https://github.com/zamshakirill/C_programming_1curse.git
 cd C_programming_1curse
 git config --global user.name "Kirill Zamsha"
 git config --global user.email "zamsha.kirill00@gmail.com"
@@ -178,7 +178,7 @@ git push
 [main c3a1911] Stage and commit in sort.c
 1 file changed, 1 insertion(+), 1 deletion(-)
 
-To https://github.com/zamshakiri11/C_programming_1curse.git
+To https://github.com/zamshakirill/C_programming_1curse.git
  * [new branch]      main -> main
 ```
 
